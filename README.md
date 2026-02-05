@@ -1,7 +1,4 @@
-## Hi there 👋
 
-<!--
-**hima3117/hima3117** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 # 💫 About Me:
 👋 Hi, I’m Himanshi<br>🎓 Computer Science Engineering student<br>💻 Full-Stack Web Developer (React • Node.js • MongoDB)<br>🚀 Interested in building real-world projects and collaborative applications<br>📚 Currently improving modern web technologies., backend architecture, and system design
